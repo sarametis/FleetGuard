@@ -154,7 +154,7 @@ namespace FleetGuard.Forms
             lblBrand.Name = "lblBrand";
             lblBrand.Size = new Size(240, 96);
             lblBrand.TabIndex = 0;
-            lblBrand.Text = "FiloNet.";
+            lblBrand.Text = "FleetGuard";
             lblBrand.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // pnlHeader
@@ -190,6 +190,7 @@ namespace FleetGuard.Forms
             pnlContent.Name = "pnlContent";
             pnlContent.Size = new Size(1131, 881);
             pnlContent.TabIndex = 2;
+            pnlContent.Paint += pnlContent_Paint;
             // 
             // statusStrip
             // 

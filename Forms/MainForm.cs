@@ -82,4 +82,9 @@ public partial class MainForm : Form
             lblStatus.Text = "Durum bilgisi okunamadı.";
         }
     }
+
+    private void pnlContent_Paint(object sender, PaintEventArgs e)
+    {
+
+    }
 }
